@@ -1,0 +1,9 @@
+__pycache__/
+venv/
+.env
+*.pyc
+.DS_Store
+.idea/
+*.sqlite3
+# If you don't want to push the DB, uncomment:
+# cafes.db

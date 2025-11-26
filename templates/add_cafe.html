@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h2>Add a new cafe</h2>
+  <form method="post">
+    {{ form.hidden_tag() }}
+    <p>{{ form.name.label }}<br>{{ form.name(size=40) }}</p>
+    <p>{{ form.location.label }}<br>{{ form.location(size=60) }}</p>
+    <p>{{ form.seats.label }}<br>{{ form.seats(size=8) }}</p>
+    <p>{{ form.img_url.label }}<br>{{ form.img_url(size=80) }}</p>
+    <p>{{ form.has_wifi() }} {{ form.has_wifi.label }}</p>
+    <p>{{ form.has_coffee() }} {{ form.has_coffee.label }}</p>
+    <p>{{ form.submit() }}</p>
+  </form>
+{% endblock %}

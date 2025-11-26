@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h2>All Cafes</h2>
+  <div class="cafes-grid">
+    {% for cafe in cafes %}
+    <article class="cafe-card">
+      {% if cafe.img_url %}
+        <img src="{{ cafe.img_url }}" alt="{{ cafe.name }}" class="cafe-img">
+      {% endif %}
+      <h3>{{ cafe.name }}</h3>
+      <p>{{ cafe.location }}</p>
+      <p>Seats: {{ cafe.seats or '—' }}</p>
+      <p>Wi-Fi: {{ 'Yes' if cafe.has_wifi else 'No' }} | Coffee: {{ 'Yes' if cafe.has_coffee else 'No' }}</p>
+      <form action="{{ url_for('delete_cafe', cafe_id=cafe.id) }}" method="post" onsubmit="return confirm('Delete this cafe?');">
+        <button type="submit">Delete</button>
+      </form>
+    </article>
+    {% endfor %}
+  </div>
+{% endblock %}
