@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Café</title>
+</head>
+<body>
+<h1>Add a New Café</h1>
+
+<form action="/add" method="POST">
+    <label>Name:</label>
+    <input type="text" name="name" required><br><br>
+
+    <label>Map URL:</label>
+    <input type="text" name="map_url" required><br><br>
+
+    <label>Image URL:</label>
+    <input type="text" name="img_url" required><br><br>
+
+    <label>Location:</label>
+    <input type="text" name="location" required><br><br>
+
+    <label>Seats:</label>
+    <input type="text" name="seats"><br><br>
+
+    <label>Coffee Price:</label>
+    <input type="text" name="coffee_price"><br><br>
+
+    <label>Has Wifi:</label>
+    <input type="checkbox" name="has_wifi" value="1"><br><br>
+
+    <label>Has Toilet:</label>
+    <input type="checkbox" name="has_toilet" value="1"><br><br>
+
+    <label>Has Sockets:</label>
+    <input type="checkbox" name="has_sockets" value="1"><br><br>
+
+    <label>Can Take Calls:</label>
+    <input type="checkbox" name="can_take_calls" value="1"><br><br>
+
+    <button type="submit">Add Café</button>
+</form>
+</body>
+</html>
