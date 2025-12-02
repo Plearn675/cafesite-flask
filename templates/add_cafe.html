@@ -1,14 +1,47 @@
-{% extends 'base.html' %}
-{% block content %}
-  <h2>Add a new cafe</h2>
-  <form method="post">
-    {{ form.hidden_tag() }}
-    <p>{{ form.name.label }}<br>{{ form.name(size=40) }}</p>
-    <p>{{ form.location.label }}<br>{{ form.location(size=60) }}</p>
-    <p>{{ form.seats.label }}<br>{{ form.seats(size=8) }}</p>
-    <p>{{ form.img_url.label }}<br>{{ form.img_url(size=80) }}</p>
-    <p>{{ form.has_wifi() }} {{ form.has_wifi.label }}</p>
-    <p>{{ form.has_coffee() }} {{ form.has_coffee.label }}</p>
-    <p>{{ form.submit() }}</p>
-  </form>
-{% endblock %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add a New Café</title>
+</head>
+
+<body>
+<h1>Add a New Café</h1>
+
+<form action="/add" method="POST">
+
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Map URL:</label><br>
+    <input type="text" name="map_url" required><br><br>
+
+    <label>Image URL:</label><br>
+    <input type="text" name="img_url" required><br><br>
+
+    <label>Location:</label><br>
+    <input type="text" name="location" required><br><br>
+
+    <label>Seats:</label><br>
+    <input type="text" name="seats"><br><br>
+
+    <label>Coffee Price:</label><br>
+    <input type="text" name="coffee_price"><br><br>
+
+    <label>Has Wi-Fi:</label>
+    <input type="checkbox" name="has_wifi" value="1"><br><br>
+
+    <label>Has Toilet:</label>
+    <input type="checkbox" name="has_toilet" value="1"><br><br>
+
+    <label>Has Sockets:</label>
+    <input type="checkbox" name="has_sockets" value="1"><br><br>
+
+    <label>Can Take Calls:</label>
+    <input type="checkbox" name="can_take_calls" value="1"><br><br>
+
+    <button type="submit">Add Café</button>
+</form>
+
+</body>
+</html>

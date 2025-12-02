@@ -100,7 +100,7 @@ def create_app(db_path=None):
         db.session.commit()
         return redirect(url_for('index'))
 
-    return app
+    return app  # <-- VERY IMPORTANT
 
 if __name__ == '__main__':
     app = create_app(r"C:\Users\catar\Web Development\88 - cafesite-flask\cafes_1.db")
